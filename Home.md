@@ -10,7 +10,7 @@ composer update
 /yiibasic/config/db.php
 
 ### การเพิ่มเมนูรายงาน
-1.เพิ่มชื่อรายงานและลิงค์
+1. เพิ่มชื่อรายงานและลิงค์
 /yiibasic/themes/adminlte/layouts/left.php
 2. เพิ่มไฟล์ที่ใช้การควบคุม(Controller) ในโฟลเดอร์
 yiibasic/controllers/
